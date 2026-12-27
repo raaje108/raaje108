@@ -2,6 +2,8 @@
 
 I build software that helps people ask questions of their data. My projects range from finding the exact sentence behind a legal claim to querying a ledger in plain English.
 
+**[Explore the portfolio ↗](https://raaje108.github.io/raaje108/)**
+
 ### Selected work
 
 | Project | What you can try |
